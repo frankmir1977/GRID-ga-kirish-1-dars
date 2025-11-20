@@ -1,0 +1,28 @@
+.ota {
+  border: 5px solid #000;
+  height: 400px;
+
+  display: grid;
+  grid-template-columns: 100px 100px 100px 100px;
+  grid-template-rows: 100px 100px 100px 100px;
+}
+
+.kataklar {
+  border: 1px solid #000;
+}
+
+/*
+bu darsimizda grid ning responsive bo'lmagan holati ya'ni ustunlar va qatorlarga aniq bir o'lcham berib foydalanish tushuntirilgan. 
+
+Bu yerda: grid-template-columns: 100px 100px 100px 100px;
+gridning har biri 100px kenglikka ega bo'lgan 4 
+ta ustuni berib foydalanilgan holati.
+
+Bu yerda: grid-template-rows: 100px 100px 100px 100px;
+gridning har biri 100px balandlikka ega bo'lgan 4 
+ta qatori berib foydalanilgan holati.
+
+
+
+
+*/
